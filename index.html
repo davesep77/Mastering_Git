@@ -3,48 +3,392 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>devops full tutorials</title>
+    <title>Ethio_Git | From Zero to Git Hero</title>
+    <meta name="description" content="A beginner's guide to professionalism in Git and GitHub. Master the flow of moving code between your computer and the cloud.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>devops full tutorials</h1>
-    <p>this is a simple web page</p>
-    <button type="button">click me</button>
-    <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">google</a>
-    <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_120x44dp.png" alt="google logo" >
-    <ul>
-        <li>item 1</li>
-        <li>item 2</li>
-        <li>item 3</li>
-    </ul>
-    <ol>
-        <li>item 1</li>
-        <li>item 2</li>
-        <li>item 3</li>
-    </ol>
-    <table>
-        <tr>
-            <th>header 1</th>
-            <th>header 2</th>
-            <th>header 3</th>
-        </tr>
-        <tr>
-            <td>cell 1</td>
-            <td>cell 2</td>
-            <td>cell 3</td>
-        </tr>
-    </table>
-    <form>
-        <label for="name">name:</label>
-        <input type="text" id="name" name="name">
-        <label for="email">email:</label>
-        <input type="email" id="email" name="email">
-        <label for="password">password:</label>
-        <input type="password" id="password" name="password">
-        <label for="message">message:</label>
-        <textarea id="message" name="message"></textarea>
-        <button type="submit">submit</button>
-    </form>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <i class="ph ph-git-branch logo-icon"></i>
+                <h1 class="logo-text">Ethio_Git</h1>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#intro" class="nav-link active"><i class="ph ph-info"></i> Introduction</a>
+                <a href="#phase1" class="nav-link"><i class="ph ph-number-square-one"></i> Phase 1: Foundation</a>
+                <a href="#phase2" class="nav-link"><i class="ph ph-number-square-two"></i> Phase 2: GitHub</a>
+                <a href="#phase3" class="nav-link"><i class="ph ph-number-square-three"></i> Phase 3: Pro Workflow</a>
+                <a href="#phase4" class="nav-link"><i class="ph ph-number-square-four"></i> Phase 4: Mastery</a>
+                <a href="#phase5" class="nav-link"><i class="ph ph-number-square-five"></i> Phase 5: Pro Level</a>
+                <a href="#tips" class="nav-link"><i class="ph ph-lightbulb"></i> Pro Tips</a>
+                <a href="#checklist" class="nav-link"><i class="ph ph-check-square"></i> Project Checklist</a>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Master Version Control.</p>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="hero" id="intro">
+                <div class="hero-content">
+                    <span class="badge">Beginner to Pro</span>
+                    <h1 class="hero-title">From Zero to <span class="gradient-text">Git Hero</span></h1>
+                    <p class="hero-subtitle">A Beginner's Guide to Professionalism</p>
+                    <p class="hero-desc">Git is a Version Control System (VCS) that tracks changes to your code. GitHub is the Cloud Platform where that code lives. To become a "pro," you need to master the flow of moving code between your computer and the cloud.</p>
+                    <div class="hero-actions">
+                        <a href="#phase1" class="btn btn-primary">Start Learning <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="hero-graphics">
+                    <div class="floating-icon icon-git"><i class="ph ph-git-merge"></i></div>
+                    <div class="floating-icon icon-github"><i class="ph ph-github-logo"></i></div>
+                    <div class="floating-icon icon-terminal"><i class="ph ph-terminal-window"></i></div>
+                </div>
+            </header>
+
+            <div class="content-wrapper">
+
+                <!-- Phase 1 -->
+                <section id="phase1" class="content-section fade-in">
+                    <div class="section-badge">Day 1</div>
+                    <h2 class="section-title">Phase 1: The Foundation</h2>
+                    <p class="section-desc">Before diving into advanced commands, we must set up the foundation.</p>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="ph ph-user-circle"></i> 1. Installation & Identity</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Before you type a single line of code, Git needs to know who you are.</p>
+                            <ul class="styled-list">
+                                <li><strong>Install Git:</strong> <a href="https://git-scm.com" target="_blank">git-scm.com</a></li>
+                                <li><strong>Set Identity:</strong> Run the following commands in your terminal:</li>
+                            </ul>
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <div class="mac-dots"><span></span><span></span><span></span></div>
+                                    <span class="code-lang">bash</span>
+                                    <button class="copy-btn" title="Copy to clipboard"><i class="ph ph-copy"></i></button>
+                                </div>
+                                <pre><code>git config --global user.name "Your Name"
+git config --global user.email "you@example.com"</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="ph ph-star"></i> 2. The "Big Three" Commands</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Every project starts with these steps.</p>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">1</div>
+                                    <div class="timeline-content">
+                                        <h4>Initialize</h4>
+                                        <p>Create a hidden folder <code>.git</code> to start tracking.</p>
+                                        <div class="inline-code-box"><code>git init</code></div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">2</div>
+                                    <div class="timeline-content">
+                                        <h4>Stage Files</h4>
+                                        <p>Move files to the Staging Area (the "waiting room").</p>
+                                        <div class="inline-code-box"><code>git add &lt;file&gt;</code></div>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <div class="timeline-marker">3</div>
+                                    <div class="timeline-content">
+                                        <h4>Commit Changes</h4>
+                                        <p>Save a permanent snapshot of your work.</p>
+                                        <div class="inline-code-box"><code>git commit -m "feat: initial commit"</code></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Phase 2 -->
+                <section id="phase2" class="content-section fade-in">
+                    <div class="section-badge fade-in">Day 2</div>
+                    <h2 class="section-title fade-in">Phase 2: Connecting to GitHub</h2>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="ph ph-key"></i> 1. SSH Authentication</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Pros don't type passwords. Set up an SSH key to link your computer to GitHub securely.</p>
+                            <ol class="steps-list">
+                                <li><strong>Generate key:</strong> 
+                                    <div class="code-block">
+                                        <div class="code-header">
+                                            <div class="mac-dots"><span></span><span></span><span></span></div>
+                                            <button class="copy-btn"><i class="ph ph-copy"></i></button>
+                                        </div>
+                                        <pre><code>ssh-keygen -t ed25519 -C "email@example.com"</code></pre>
+                                    </div>
+                                </li>
+                                <li>Copy the content of <code>~/.ssh/id_ed25519.pub</code>.</li>
+                                <li>Go to <strong>GitHub Settings > SSH and GPG keys</strong> and paste it.</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="ph ph-cloud-arrow-up"></i> 2. Pushing to the Cloud</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Create a repository on GitHub, then link it:</p>
+                            <div class="code-block">
+                                <div class="code-header">
+                                    <div class="mac-dots"><span></span><span></span><span></span></div>
+                                    <span class="code-lang">bash</span>
+                                    <button class="copy-btn"><i class="ph ph-copy"></i></button>
+                                </div>
+                                <pre><code>git remote add origin https://github.com/username/repo.git
+git branch -M main
+git push -u origin main</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Phase 3 -->
+                <section id="phase3" class="content-section fade-in">
+                    <div class="section-badge fade-in">The "Pro" Secret</div>
+                    <h2 class="section-title fade-in">Phase 3: The Professional Workflow</h2>
+                    <p class="section-desc fade-in">A professional developer never works directly on the main branch. They use the Feature Branch Workflow.</p>
+
+                    <div class="glass-panel">
+                        <div class="workflow-step">
+                            <div class="step-icon"><i class="ph ph-git-branch"></i></div>
+                            <div class="step-info">
+                                <h3>1. Create a Branch</h3>
+                                <p>Isolate your work from the production codebase.</p>
+                                <div class="code-block mt-2">
+                                    <div class="code-header">
+                                        <button class="copy-btn"><i class="ph ph-copy"></i></button>
+                                    </div>
+                                    <pre><code>git checkout -b feature/login-page</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="workflow-step">
+                            <div class="step-icon"><i class="ph ph-code"></i></div>
+                            <div class="step-info">
+                                <h3>2. Work and Commit</h3>
+                                <p>Make your changes, then save them.</p>
+                                <div class="code-block mt-2">
+                                    <div class="code-header">
+                                        <button class="copy-btn"><i class="ph ph-copy"></i></button>
+                                    </div>
+                                    <pre><code>git add .
+git commit -m "feat: add login form validation"</code></pre>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="workflow-step">
+                            <div class="step-icon"><i class="ph ph-git-pull-request"></i></div>
+                            <div class="step-info">
+                                <h3>3. The Pull Request (PR)</h3>
+                                <p>Push your branch to GitHub and create a PR.</p>
+                                <div class="code-block mt-2">
+                                    <div class="code-header">
+                                        <button class="copy-btn"><i class="ph ph-copy"></i></button>
+                                    </div>
+                                    <pre><code>git push origin feature/login-page</code></pre>
+                                </div>
+                                <div class="alert alert-info mt-3">
+                                    <i class="ph ph-info"></i> 
+                                    <span>Go to GitHub, click <strong>"Compare & Pull Request"</strong>. This allows others to review your code before it merges into the main project.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Phase 4 -->
+                <section id="phase4" class="content-section fade-in">
+                    <div class="section-badge fade-in">Cleaning Up</div>
+                    <h2 class="section-title fade-in">Phase 4: Intermediate Mastery</h2>
+                    
+                    <div class="grid-2">
+                        <div class="card">
+                            <div class="card-header">
+                                <h3><i class="ph ph-magnifying-glass"></i> 1. git status & git log</h3>
+                            </div>
+                            <div class="card-body">
+                                <p>Always know where you are.</p>
+                                <ul class="styled-list">
+                                    <li><code>git status</code>: See what's staged or modified.</li>
+                                    <li><code>git log --oneline --graph</code>: See a beautiful history of your commits.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="card">
+                            <div class="card-header">
+                                <h3><i class="ph ph-archive-box"></i> 2. git stash</h3>
+                            </div>
+                            <div class="card-body">
+                                <p>Imagine you're halfway through a feature but need to fix a bug urgently.</p>
+                                <ol class="steps-list small-steps">
+                                    <li>Use <code>git stash</code> to "hide" your current work.</li>
+                                    <li>Fix the bug.</li>
+                                    <li>Use <code>git stash pop</code> to bring your work back.</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Phase 5 -->
+                <section id="phase5" class="content-section fade-in">
+                    <div class="section-badge fade-in">Advanced</div>
+                    <h2 class="section-title fade-in">Phase 5: The "Pro" Level</h2>
+                    
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="ph ph-arrows-merge"></i> 1. Git Rebase (The Clean History)</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Instead of messy "Merge commits," pros use rebase to keep a linear history.</p>
+                            <div class="code-block mt-2">
+                                <div class="code-header">
+                                    <button class="copy-btn"><i class="ph ph-copy"></i></button>
+                                </div>
+                                <pre><code>git checkout feature/branch
+git rebase main</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3><i class="ph ph-compress"></i> 2. Squashing Commits</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>Don't let your history show 50 "Fixed typo" commits. Use <code>git rebase -i</code> to "squash" multiple small commits into one clean, professional commit before merging.</p>
+                        </div>
+                    </div>
+
+                    <div class="card alert-card">
+                        <div class="card-header">
+                            <h3><i class="ph ph-warning-circle"></i> 3. Resolving Conflicts</h3>
+                        </div>
+                        <div class="card-body">
+                            <p>When two people change the same line, Git stops. Here is how to fix it:</p>
+                            <ol class="steps-list">
+                                <li>Open the file.</li>
+                                <li>Look for <code><<<<<<< HEAD</code>.</li>
+                                <li>Choose which code to keep (remove the markers).</li>
+                                <li><code>git add</code> and <code>git commit</code>.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Pro Tips -->
+                <section id="tips" class="content-section highlight-section fade-in">
+                    <h2 class="section-title text-center"><i class="ph ph-shooting-star"></i> Pro Tips for Success</h2>
+                    <div class="tips-grid">
+                        <div class="tip-card">
+                            <div class="tip-icon"><i class="ph ph-chat-text"></i></div>
+                            <h4>Meaningful Messages</h4>
+                            <p>Use the imperative mood (e.g., "Add feature" instead of "Added feature").</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-icon"><i class="ph ph-clock-counter-clockwise"></i></div>
+                            <h4>Commit Often, Push Less</h4>
+                            <p>Commit small logical chunks. Only push when the feature is ready for review.</p>
+                        </div>
+                        <div class="tip-card">
+                            <div class="tip-icon"><i class="ph ph-file-dashed"></i></div>
+                            <h4>Use .gitignore</h4>
+                            <p>Always include a <code>.gitignore</code> file to prevent uploading node_modules, .env (secrets), or OS junk.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Checklist -->
+                <section id="checklist" class="content-section fade-in">
+                    <h2 class="section-title"><i class="ph ph-check-circle"></i> Project Checklist</h2>
+                    <p class="section-desc">Mark these off on your first project.</p>
+                    
+                    <div class="interactive-checklist">
+                        <label class="check-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="check-text">Initialize git</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="check-text">Create a .gitignore</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="check-text">Create a README.md</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="check-text">Commit your first version</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="check-text">Push to GitHub</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="check-text">Create a separate branch for a new feature</span>
+                        </label>
+                        <label class="check-item">
+                            <input type="checkbox">
+                            <span class="checkmark"></span>
+                            <span class="check-text">Merge that branch via a Pull Request</span>
+                        </label>
+                    </div>
+                    
+                    <div class="checklist-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span id="progressText">0/7 Completed</span>
+                    </div>
+
+                </section>
+
+            </div>
+            
+            <footer class="app-footer">
+                <p>Designed for the next generation of developers.</p>
+            </footer>
+        </main>
+    </div>
+
     <script src="script.js"></script>
-    <link rel="stylesheet" href="style.css">
 </body>
 </html>
